@@ -1,74 +1,75 @@
 /* styles/profilePage.module.css */
 
 .main {
-  max-width: 600px;
-  margin: 2rem auto;
-  padding: 1rem;
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
 }
+
+/* Headings */
+
+.heading {
+  color: var(--heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.subHeading {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Inputs (use global styling, just spacing) */
 
 .input {
   width: 100%;
-  margin-bottom: 1rem;
-  padding: 0.5rem;
-  border-radius: 6px;
-  border: 2px solid var(--border-green);
-  background-color: var(--bg-panel);
-  color: var(--text-main);
-  font-weight: 500;
-  transition: border-color 0.3s ease;
+  margin-bottom: 1.25rem;
 }
 
-.input:focus {
-  outline: none;
-  border-color: var(--accent-bright);
-  box-shadow: 0 0 8px var(--accent-bright);
-}
+/* Buttons (inherit global button styles) */
 
 .button {
   width: 100%;
-  padding: 10px;
-  border-radius: 12px; /* More rounded */
-  border: 2px solid var(--accent-green);
-  background-color: #2a4d32;
-  color: #c9f7c0;
-  cursor: pointer;
-  font-weight: 600;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.4);
+  margin-top: 0.5rem;
 }
 
-.button:hover {
-  background-color: var(--accent-green);
-  color: var(--bg-dark);
-  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.7);
-  border-color: var(--accent-bright);
-}
+/* Section spacing */
 
 .section {
   margin-top: 3rem;
 }
 
+/* Lists */
+
 .list {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
+/* Card-style items */
+
 .listItem {
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  padding: 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
   margin-bottom: 1rem;
+  background-color: var(--bg-panel);
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
+
+.listItem:hover {
+  background-color: var(--bg-hover);
+  transform: translateY(-2px);
+}
+
+/* Links */
 
 .link {
   text-decoration: none;
   color: inherit;
-}
-
-.heading {
-  color: var(--heading);
-}
-
-.subHeading {
-  color: #b8e6c1;
+  display: block;
 }

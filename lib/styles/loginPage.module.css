@@ -2,73 +2,56 @@
 
 .main {
   background-color: var(--bg-panel);
-  padding: 2rem;
-  border-radius: 16px;
-  max-width: 400px;
-  margin: 2rem auto;
-  box-shadow: 0 4px 12px rgba(15, 30, 26, 0.6);
+  padding: 2.5rem 2.25rem;
+  border-radius: 14px;
+  max-width: 420px;
+  margin: 4rem auto;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
   color: var(--text-main);
 }
+
+/* Title */
 
 .header {
   text-align: center;
   color: var(--heading);
   font-weight: 700;
-  margin-bottom: 1.5rem;
-  font-family: var(--font-body);
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  letter-spacing: 0.02em;
 }
+
+/* Labels */
 
 .label {
   display: block;
-  margin-bottom: 0.5rem;
-  color: #b8e6c1;
+  margin-bottom: 0.35rem;
+  color: var(--text-muted);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
+
+/* Inputs */
 
 .input {
-  padding: 0.625rem 0.75rem;
-  border-radius: 8px;
-  border: 2px solid var(--border-green);
   width: 100%;
-  background-color: var(--bg-panel);
-  color: var(--text-main);
-  font-weight: 500;
-  margin-bottom: 1rem;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.25rem;
 }
 
-.input:focus {
-  outline: none;
-  border-color: var(--accent-bright);
-  box-shadow: 0 0 8px var(--accent-bright);
-}
+/* Button (use global style but make it full width) */
 
 .button {
   width: 100%;
-  padding: 0.75rem;
-  border-radius: 999px; /* fully rounded */
-  border: 2px solid var(--accent-green);
-  background-color: #2a4d32;
-  color: #c9f7c0;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.4);
-  font-size: 1rem;
+  margin-top: 0.5rem;
 }
 
-.button:hover {
-  background-color: var(--accent-green);
-  color: var(--bg-dark);
-  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.7);
-  border-color: var(--accent-bright);
-}
+/* Error message */
 
 .error {
   color: var(--error-red);
-  font-weight: 600;
+  font-weight: 500;
   text-align: center;
   margin-bottom: 1rem;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }

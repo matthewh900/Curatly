@@ -1,14 +1,22 @@
-/* PublicExhibitions.module.css */
+/* styles/publicExhibitions.module.css */
 
 .main {
-  padding: 2rem;
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
 }
 
+/* Page title */
+
 .heading {
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
-  font-weight: bold;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--heading);
+  margin-bottom: 2rem;
+  letter-spacing: 0.02em;
 }
+
+/* List */
 
 .list {
   list-style: none;
@@ -16,17 +24,26 @@
   margin: 0;
 }
 
+/* Exhibition cards */
+
 .listItem {
   margin-bottom: 1rem;
 }
 
+/* Clickable card */
+
 .link {
+  display: block;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-panel);
   text-decoration: none;
   color: inherit;
-  display: block;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .link:hover {
-  background-color: #f0f0f0;
+  background-color: var(--bg-hover);
+  transform: translateY(-2px);
 }

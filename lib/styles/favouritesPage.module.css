@@ -1,83 +1,102 @@
-/* FavouritesPage.module.css */
+/* FavouritesPage styles */
 
-/* === FavouritesPage styles === */
 .main {
-  max-width: 700px;
-  margin: 2rem auto;
-  padding: 0 1rem;
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
 }
 
-.title {
-  text-align: center;
-}
-
+.title,
 .centerText {
   text-align: center;
+  color: var(--heading);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
 }
+
+/* Grid for artworks */
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 15px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
 }
 
-/* === ArtworkCard styles === */
+/* Artwork Card */
+
 .artCard {
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  padding: 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
-.artImage {
-  width: 100%;
-  height: 140px;
-  object-fit: cover;
-  border-radius: 4px;
+.artCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background-color: var(--bg-hover);
 }
 
+/* Artwork image */
+
+.artImage,
 .imagePlaceholder {
   width: 100%;
   height: 140px;
-  background-color: #eee;
-  border-radius: 4px;
+  border-radius: 10px;
+  object-fit: cover;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #999;
 }
 
+.imagePlaceholder {
+  background-color: var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Artwork details */
+
 .artTitle {
-  font-size: 16px;
-  margin: 10px 0 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0.25rem;
+  color: var(--heading);
 }
 
 .artArtist {
-  font-size: 14px;
-  margin: 0 0 4px;
-  color: #555;
+  font-size: 0.875rem;
+  margin: 0 0 0.25rem;
+  color: var(--text-muted);
 }
 
 .artDate {
-  font-size: 12px;
+  font-size: 0.75rem;
   margin: 0;
-  color: #777;
+  color: var(--text-muted);
 }
+
+/* Links */
 
 .link {
-  margin-top: 8px;
-  font-size: 12px;
-  color: #0070f3;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--accent);
   text-decoration: none;
+  transition: opacity 0.2s ease;
 }
 
-/* === AddToExhibitionButton styles === */
-.openButton {
-  cursor: pointer;
+.link:hover {
+  opacity: 0.8;
 }
+
+/* AddToExhibitionButton modal */
 
 .backdrop {
   position: fixed;
@@ -85,7 +104,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: rgba(0, 0, 0, 0.3);
+  background-color: rgba(0,0,0,0.5);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -93,14 +112,14 @@
 }
 
 .modal {
-  background-color: black;
-  padding: 20px;
-  border-radius: 4px;
+  background-color: var(--bg-panel);
+  padding: 1.5rem;
+  border-radius: 14px;
   width: 320px;
   max-width: 90%;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
   position: relative;
-  color: white;
+  color: var(--text-main);
 }
 
 .closeButton {
@@ -109,30 +128,31 @@
   right: 8px;
   border: none;
   background: transparent;
-  font-size: 20px;
+  font-size: 1.2rem;
   cursor: pointer;
   line-height: 1;
-  color: white;
+  color: var(--text-main);
 }
+
+/* Inputs and selects (spacing only — global styles handle colors) */
 
 .input,
 .select {
   width: 100%;
-  padding: 8px;
-  margin-bottom: 10px;
-  box-sizing: border-box;
-  background-color: #222;
-  border: 1px solid #444;
-  color: white;
-  border-radius: 4px;
+  margin-bottom: 1rem;
 }
+
+/* Buttons (use global button styles) */
 
 .button {
-  cursor: pointer;
-  margin-right: 8px;
-  padding: 6px 12px;
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
 }
 
+/* Messages */
+
 .message {
-  margin-top: 12px;
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-main);
 }

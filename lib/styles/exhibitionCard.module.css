@@ -1,29 +1,38 @@
+/* styles/exhibitionCard.module.css */
+
 .card {
   display: flex;
   gap: 1rem;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background-color: var(--bg-panel);
   text-decoration: none;
   color: inherit;
-  transition: box-shadow 0.3s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .card:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background-color: var(--bg-hover);
 }
+
+/* Thumbnail wrapper */
 
 .thumbnailWrapper {
   flex-shrink: 0;
   width: 100px;
   height: 100px;
   overflow: hidden;
-  border-radius: 6px;
-  background-color: #eee;
+  border-radius: 10px;
+  background-color: var(--border-subtle);
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
+/* Image inside thumbnail */
 
 .thumbnail {
   width: 100%;
@@ -31,21 +40,37 @@
   object-fit: cover;
 }
 
+/* Placeholder for missing image */
+
 .noThumbnail {
-  color: #999;
+  color: var(--text-muted);
   font-size: 0.9rem;
+  text-align: center;
 }
+
+/* Content area */
 
 .content {
   flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
+/* Exhibition name / title */
+
 .name {
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.4rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--heading);
 }
+
+/* Description / short details */
 
 .description {
   margin: 0;
-  color: #666;
   font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.4;
 }
